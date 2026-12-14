@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer biometric pod ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,0 54,85 A31,31 0 1,0 54,23 Z"
+        android:strokeColor="#FF38BDF8"
+        android:strokeWidth="3.5" />
+    <!-- Bold filled heart silhouette inside safe zone -->
+    <path
+        android:fillColor="#FFF87171"
+        android:pathData="M54,74 L51.1,71.4 C40.8,62.0 34,55.8 34,48.2 C34,42.0 38.8,37.2 45,37.2 C48.5,37.2 51.9,38.8 54,41.4 C56.1,38.8 59.5,37.2 63,37.2 C69.2,37.2 74,42.0 74,48.2 C74,55.8 67.2,62.0 56.9,71.4 Z" />
+    <!-- Crisp ECG pulse line cutting through the heart -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,53 L43,53 L47,44 L52,62 L57,41 L61,55 L65,53 L77,53"
+        android:strokeColor="#FF0B132B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,53 L43,53 L47,44 L52,62 L57,41 L61,55 L65,53 L77,53"
+        android:strokeColor="#FF34D399"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+</vector>

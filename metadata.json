@@ -1,0 +1,6 @@
+{
+  "name": "PotsPod Lab",
+  "description": "On-device Bluetooth Low Energy POTS, sleep, actigraphy, and barometric weather telemetry lab for laurs_pots_pod.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

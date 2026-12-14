@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PotsPod Lab</string>
+    <string name="lab_title">Laur\'s POTS &amp; Sleep Lab</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_scanning">Scanning for laurs_pots_pod…</string>
+    <string name="status_connecting">Connecting to Pod…</string>
+    <string name="status_connected_syncing">Connected (Syncing…)</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_add_trigger">+ Trigger</string>
+    <string name="action_save_csv">Save CSV</string>
+    <string name="action_load_csv">Load CSV</string>
+    <string name="action_share_csv">Share CSV</string>
+    <string name="action_clear">Clear</string>
+    <string name="nav_dashboard">Live Lab</string>
+    <string name="nav_charts">7 Charts</string>
+    <string name="nav_stand_test">Stand Test</string>
+    <string name="nav_insights">Insights</string>
+    <string name="cd_pod_status">Bluetooth pod connection status</string>
+    <string name="cd_add_trigger">Log a symptom or trigger marker</string>
+    <string name="cd_settings">Open pod diagnostics and alert settings</string>
+    <string name="cd_refresh_weather">Refresh local barometric weather</string>
+    <string name="widget_quick_trigger_desc">One-tap background POTS trigger and symptom logger without opening the app</string>
+</resources>
